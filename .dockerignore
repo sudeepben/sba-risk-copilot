@@ -1,0 +1,12 @@
+data/
+mlruns/
+mlartifacts/
+.venv/
+venv/
+.git/
+__pycache__/
+notebooks/
+reports/
+tests/
+docs/
+.env

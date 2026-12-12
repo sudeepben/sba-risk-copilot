@@ -1,0 +1,10 @@
+# RAG explainability agent (install after requirements.txt)
+langchain-core>=0.3
+langchain-community>=0.3
+langchain-text-splitters>=0.3
+langchain-anthropic>=0.3
+pypdf>=4.0
+faiss-cpu>=1.8
+fastembed>=0.3
+# optional, only if you use OpenAI instead of Anthropic:
+# langchain-openai>=0.2

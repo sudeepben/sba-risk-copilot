@@ -1,0 +1,26 @@
+# data is downloaded, never committed (it's ~1 GB)
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+
+# experiment logs & generated files
+mlruns/
+mlartifacts/
+reports/*.png
+reports/*.csv
+models/*
+!models/.gitkeep
+vectorstore/*
+!vectorstore/.gitkeep
+docs/sba_guidelines/*.pdf
+
+# python / env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
